@@ -1,0 +1,5 @@
+{
+  "name": "Câu Cá Vạn Cân",
+  "description": "A high-fidelity HTML5 fishing game using Canvas 2D and React. Features boss battles, rod upgrades, character skills, and physics-based line tension mechanics.",
+  "requestFramePermissions": []
+}
